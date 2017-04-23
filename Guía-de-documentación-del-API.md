@@ -1,4 +1,4 @@
-> A continuación se muestra un ejemplo de cómo se debería documentar un endpoint de esta aplicación. Para utilizar este formato en tu documentación, presiona el botón **Edit** y copia este formato desde el *Título del Recurso*, asegurándote de borrar los comentarios. Basado en [este gist de @iros](https://gist.github.com/iros/3426278)
+> A continuación se muestra un ejemplo de cómo se debería documentar un endpoint de esta aplicación. Para utilizar este formato en tu documentación, presiona el botón **Edit** y copia el formato desde el *Título del Recurso*, asegurándote de borrar los comentarios. Basado en [este gist de @iros](https://gist.github.com/iros/3426278)
 
 **Título del Recurso**
 ----
@@ -49,16 +49,20 @@ Cualquier información adicional sobre el recurso debe ir descrita aquí. Utilic
 
   * **curl:**
 
-        $ curl -X PUT http://www.cime.cl/nombre_del_recurso/qwerty-uiop-123 -d '{"name": "nuevo nombre"}'
+    ```bash
+    $ curl -X PUT http://www.cime.cl/nombre_del_recurso/qwerty-uiop-123 -d '{"name": "nuevo nombre"}'
+    ```
 
   * **jQuery (ES2015):**
-
-        let recursoActualizado = { name: 'nuevo nombre' };
-        $.ajax({
-          url: 'http://www.cime.cl/nombre_del_recurso/qwerty-uiop-123',
-          method: 'PUT',
-          data: JSON.stringify(recursoActualizado)
-        }).done((response) => {
-          console.log(`se ha actualizado el nombre a ${response.name}`);
-        })
+    
+    ```javascript
+    let recursoActualizado = { name: 'nuevo nombre' };
+    $.ajax({
+      url: 'http://www.cime.cl/nombre_del_recurso/qwerty-uiop-123',
+      method: 'PUT',
+      data: JSON.stringify(recursoActualizado)
+    }).done((response) => {
+      console.log(`se ha actualizado el nombre a ${response.name}`);
+    })
+    ```
         
