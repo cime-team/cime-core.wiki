@@ -1,4 +1,4 @@
-> A continuación se muestra un ejemplo de cómo se debería documentar un endpoint de esta aplicación. Para utilizar este formato en tu documentación, presiona el botón **Raw** y copia el formato desde el *Título del Recurso*, asegurándote de borrar los comentarios. Basado en [este gist de @iros](https://gist.github.com/iros/3426278)
+> A continuación se muestra un ejemplo de cómo se debería documentar un endpoint de esta aplicación. Para utilizar este formato en tu documentación, presiona el botón **Edit** y copia este formato desde el *Título del Recurso*, asegurándote de borrar los comentarios. Basado en [este gist de @iros](https://gist.github.com/iros/3426278)
 
 **Título del Recurso**
 ----
