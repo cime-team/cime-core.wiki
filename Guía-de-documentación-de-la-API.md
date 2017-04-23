@@ -45,7 +45,7 @@ Cualquier información adicional sobre el recurso debe ir descrita aquí. Utilic
 
 * **Llamada de Ejemplo:**
 
-  > Dependiendo del ámbito de la llamada, puedes escribir un ejemplo en uno o varios lenguajes ejecutables, como curl, jQuery, etc. Esto simplificaría la vida de algunos al querer usar el sistema y puede ayudar a explicar el uso del recurso o método.
+  > Dependiendo del ámbito de la llamada, puedes escribir un ejemplo en uno o varios lenguajes ejecutables, como curl, jQuery, etc. Esto simplificaría la vida de algunos al querer usar el sistema y puede ayudar a explicar el uso del recurso o método. Puedes obtener los nombres de los lenguajes soportados por el resaltador de código en <https://highlightjs.org/static/demo/>.
 
   * **curl:**
 
