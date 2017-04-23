@@ -8,13 +8,15 @@
 
 #### macOS/Linux/WSL
 
-    git clone git@github.com:cime-team/cime-core.git
-    cd cime-core
-    python3 -m venv .
-    source ./bin/activate
-    pip install -r requirements.pip
-    mv .env.ejemplo .env
-    ./manage.py migrate
+```shell session
+git clone git@github.com:cime-team/cime-core.git
+cd cime-core
+python3 -m venv .
+source ./bin/activate
+pip install -r requirements.pip
+mv .env.ejemplo .env
+./manage.py migrate
+```
 
 #### Windows
 
@@ -24,13 +26,15 @@ UNIX, como [Git BASH](https://git-for-windows.github.io/) o
 Linux. Si eres de esos desarrolladores que nada los separará de Windows 7,
 asegurate que `git` y `python3` estén en tu `PATH`, y sigue estas instrucciones:
 
-    git clone git@github.com:cime-team/cime-core.git
-    dir cime-core
-    python3 -m venv .
-    .\Scripts\activate.bat
-    pip install -r requirements.pip
-    copy ".\.env.ejemplo" ".\.env"
-    .\manage.py migrate
+```ini
+git clone git@github.com:cime-team/cime-core.git
+dir cime-core
+python3 -m venv .
+.\Scripts\activate.bat
+pip install -r requirements.pip
+copy ".\.env.ejemplo" ".\.env"
+.\manage.py migrate
+```
 
 Esto instalará el entorno virtual para la aplicación y sus dependencias,
 asegurando que tus dependencias de Python no se mezclen con las de tu sistema.
@@ -39,11 +43,15 @@ directorio.
 
 Cuando termines tu trabajo y quieras desactivarlo, puedes ejecutar:
 
-    deactivate #macOS/Linux
-    .\Scripts\deactivate.bat #Windows
+```shell session
+deactivate #macOS/Linux
+.\Scripts\deactivate.bat #Windows
+```
 
 ## Ejecución del servidor de desarrollo
 
 Con el entorno virtual activo, es cosa de ejecutar:
 
-    ./manage.py runserver
+```shell session
+./manage.py runserver
+```
