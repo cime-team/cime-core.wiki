@@ -4,8 +4,8 @@
   * [[Guía para el desarrollador]]
   * [[Clientes]]
 * Para colaboradores:
-  * [[Arquitectura del Sistema]]
-  * [[Instalación y Ejecución]]
+  * [[Arquitectura del sistema]]
+  * [[Instalación y ejecución]]
   * [[Guía de documentación de la API]]
   * [[Metodología del desarrollo]]
   * [[Guía de colaboración]]
